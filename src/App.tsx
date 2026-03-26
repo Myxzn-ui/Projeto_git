@@ -1,6 +1,5 @@
-import './App.css'
-    
-funct ion App() {
+import Flex from './components/componente2'
+function Flex() {
 
   return (
     <>
@@ -10,4 +9,4 @@ funct ion App() {
 
 }
 
-export default App
+export default Flex;
